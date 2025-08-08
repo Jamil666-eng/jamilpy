@@ -1,0 +1,5 @@
+x = ["jamil", "julu", "jafar","nafisa"]
+
+(*a,b,c) = x
+
+print(b)

@@ -1,0 +1,9 @@
+[2025-07-12 21:07:01] You: hi
+[2025-07-12 21:07:01] Bot: Okay! Feel free to ask something else.
+[2025-07-12 21:12:36] You: toka marbo
+[2025-07-12 21:12:36] Bot: Okay! Feel free to ask something else.
+[2025-07-12 21:12:42] You: kiyf
+[2025-07-12 21:12:42] Bot: Okay! Feel free to ask something else.
+[2025-07-12 21:12:51] You: exit
+[2025-07-12 21:12:51] Bot: Thank you! Chat again soon.
+Testing if this file creates correctly.
